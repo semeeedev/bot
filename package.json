@@ -1,0 +1,17 @@
+{
+  "name": "discord-menu-bot-persistent",
+  "version": "1.0.0",
+  "description": "Bot com menu persistente em canal: configura post_channel, target_channel e manual_text",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}

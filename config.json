@@ -1,0 +1,22 @@
+{
+  "1223816903584120934": {
+    "calculators": {
+      "1461321648308228127": {
+        "postChannelId": "1461321648308228127",
+        "messageId": "1461332028447391911",
+        "pricePer1000Net": 38,
+        "grossPer1000Net": 1430,
+        "embedTitle": "df3dw",
+        "embedDescription": "Para saber os preços dos robux selecione uma das opções em baixo.",
+        "embedColor": "#6A0DAD",
+        "embedImage": null,
+        "embedThumbnail": null,
+        "embedFooterText": null,
+        "embedFooterIcon": null,
+        "embedAuthorName": null,
+        "embedAuthorIcon": null,
+        "embedTimestamp": false
+      }
+    }
+  }
+}
